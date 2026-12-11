@@ -32,13 +32,13 @@
   },
   "dependencies": {
     "@common-grants/sdk": "~0.6.1",
-    "@modelcontextprotocol/sdk": "^1.12.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "express": "^5.2.1",
     "jiti": "^2.4.2",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "skybridge": "1.3.0",
-    "zod": "^4.4.3",
+    "zod": "^4.6.6",
     "zod3": "npm:zod@3.25.76"
   },
   "devDependencies": {
@@ -64,7 +64,21 @@
   },
   "pnpm": {
     "overrides": {
-      "brace-expansion@<5.0.6": "^5.0.6"
+      "brace-expansion@<5.0.6": "^5.0.6",
+      "handlebars@<4.7.10": "4.7.10",
+      "proxy-addr@<2.0.8": "2.0.8",
+      "cross-spawn@>=7.0.0 <7.1.1": "7.1.1",
+      "body-parser@>=2.0.0 <2.4.0": "2.4.0",
+      "fast-uri@>=3.0.0 <3.1.9": "3.1.9",
+      "ip-address@<10.7.4": "10.7.4",
+      "nanoid@<3.3.18": "3.3.18",
+      "undici@>=7.0.0 <7.30.1": "7.30.1",
+      "undici@>=8.0.0 <8.12.2": "8.12.2",
+      "hono@<4.13.16": "4.13.16",
+      "@hono/node-server@<1.19.18": "1.19.18",
+      "qs@<6.16.1": "6.16.1",
+      "sharp@<0.35.5": "0.35.5",
+      "source-map-js@<1.2.2": "1.2.2"
     }
   }
 }
