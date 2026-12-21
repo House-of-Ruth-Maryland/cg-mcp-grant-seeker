@@ -1,4 +1,4 @@
-import { z } from 'zod3';
+import { z } from 'zod';
 import type { ICommonGrantsClient, SearchParams, SearchResult } from '../types.js';
 import { wireOpportunity } from '../wire.js';
 import { createSearchInputSchema, createGetInputSchema } from './contracts.js';

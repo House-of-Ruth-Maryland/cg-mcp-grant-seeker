@@ -15,7 +15,7 @@
     "wire.ts"
   ],
   "dependencies": {
-    "@common-grants/sdk": "~0.6.1",
-    "zod3": "npm:zod@3.25.76"
+    "@common-grants/sdk": "~0.9.1",
+    "zod": "^4.6.7"
   }
 }
