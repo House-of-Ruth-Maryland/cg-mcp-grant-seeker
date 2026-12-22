@@ -1,4 +1,4 @@
-import { z } from 'zod3';
+import { z } from 'zod';
 import type { CoreToolRegistrar } from './tools.js';
 import {
   PROPUBLICA_ATTRIBUTION,

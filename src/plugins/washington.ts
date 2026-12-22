@@ -1,5 +1,5 @@
 import { definePlugin } from '@common-grants/sdk/extensions';
-import { z } from 'zod3';
+import { z } from 'zod';
 
 /*
  * Consumer-side subset of the Washington FundHub plugin contract.
@@ -50,7 +50,7 @@ const CostSharingValueSchema = z
   })
   .passthrough();
 
-const WashingtonTaxonomiesValueSchema = z.record(z.array(z.string()));
+const WashingtonTaxonomiesValueSchema = z.record(z.string(), z.array(z.string()));
 
 const washingtonCustomFields = {
   agency: {

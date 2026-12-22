@@ -1,4 +1,4 @@
-import { z } from 'zod3';
+import { z } from 'zod';
 
 /*
  * Read-only client for the ProPublica Nonprofit Explorer API, which republishes
@@ -200,7 +200,7 @@ function summary(org: z.infer<typeof searchOrganizationSchema>): FunderSummary {
 type FetchLike = (url: string, init?: RequestInit) => Promise<Response>;
 
 /** Keeps the rows that match `schema` and drops the rest. */
-function validRows<T>(schema: z.ZodType<T, z.ZodTypeDef, unknown>, rows: unknown[]): T[] {
+function validRows<T>(schema: z.ZodType<T>, rows: unknown[]): T[] {
   return rows.flatMap((row) => {
     const parsed = schema.safeParse(row);
     return parsed.success ? [parsed.data] : [];

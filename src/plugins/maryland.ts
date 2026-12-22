@@ -1,5 +1,5 @@
 import { definePlugin } from '@common-grants/sdk/extensions';
-import { z } from 'zod3';
+import { z } from 'zod';
 
 /*
  * Consumer-side subset of the Maryland Community Compass plugin contract.

@@ -1,5 +1,5 @@
 import type { McpServer as SkybridgeMcpServer } from 'skybridge/server';
-import type { z } from 'zod3';
+import type { z } from 'zod';
 import type { ICommonGrantsClient } from '../../../core/types.js';
 import { createGrantService } from '../../../core/service/grants.js';
 import {

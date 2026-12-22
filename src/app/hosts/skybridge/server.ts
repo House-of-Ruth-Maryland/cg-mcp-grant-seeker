@@ -5,7 +5,7 @@ import { registerFunderTools } from '../../../core/funder-tools.js';
 import { registerTools } from '../../../core/tools.js';
 import type { CoreToolRegistrar } from '../../../core/tools.js';
 import type { SourceConfig } from '../../../core/types.js';
-import type { z } from 'zod3';
+import type { z } from 'zod';
 import { registerSkybridgeAppTools } from './register-app-tools.js';
 
 export const APP_SERVER_INSTRUCTIONS = [

@@ -5,7 +5,7 @@ import {
   OtherEventSchema,
   SingleDateEventSchema,
 } from '@common-grants/sdk/schemas';
-import { z } from 'zod3';
+import { z } from 'zod';
 import type { ICommonGrantsClient } from './types.js';
 
 const wireDateSchema = z.string().date();
@@ -38,7 +38,7 @@ const eventWireSchema = z.union([
 const timelineWireSchema = OppTimelineSchema.extend({
   postDate: eventWireSchema.nullish(),
   closeDate: eventWireSchema.nullish(),
-  otherDates: z.record(eventWireSchema).nullish(),
+  otherDates: z.record(z.string(), eventWireSchema).nullish(),
 });
 
 /**

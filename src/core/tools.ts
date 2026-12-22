@@ -1,4 +1,4 @@
-import { z } from 'zod3';
+import { z } from 'zod';
 import type { ICommonGrantsClient } from './types.js';
 import { OpportunityWireSchema } from './wire.js';
 

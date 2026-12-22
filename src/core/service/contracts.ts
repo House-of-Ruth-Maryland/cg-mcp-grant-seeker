@@ -1,4 +1,4 @@
-import { z } from 'zod3';
+import { z } from 'zod';
 import { OpportunityWireSchema } from '../wire.js';
 /** The base CommonGrants opportunity statuses (see {@link OpportunityStatus}). */
 const STATUS_VALUES = ['open', 'forecasted', 'closed', 'custom'] as const;
